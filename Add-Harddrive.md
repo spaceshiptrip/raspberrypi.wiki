@@ -17,3 +17,30 @@ A764-6923                            ├─mmcblk0p1
 The Raspberry Pi uses mount points / and /boot. Your storage device will show up in this list, along with any other connected storage.
 
 * Use the SIZE, LABEL, and MODEL columns to identify the name of the disk partition that points to your storage device. For example, `sda1`
+* The FSTYPE column contains the filesystem type. If your storage device uses an exFAT file system, install the exFAT driver:
+```
+sudo apt update
+sudo apt install exfat-fuse
+```
+* If your storage device uses an NTFS file system, you will have read-only access to it. If you want to write to the device, you can install the ntfs-3g driver:
+```
+sudo apt update
+sudo apt install ntfs-3g
+```
+* Run the following command to get the location of the disk partition:
+```
+sudo blkid
+```
+For example, `/dev/sda1`.
+* Create a target folder to be the mount point of the storage device. The mount point name used in this case is mydisk. You can specify a name of your choice:
+```
+sudo mkdir /mnt/mydisk
+```
+* Mount the storage device at the mount point you created:
+```
+sudo mount /dev/sda1 /mnt/mydisk
+```
+* Verify that the storage device is mounted successfully by listing the contents:
+```
+ls /mnt/mydisk
+```
