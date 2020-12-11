@@ -6,7 +6,7 @@
    sudo apt update && sudo apt install yarn
    ```
    1. Note: Ubuntu 17.04 comes with `cmdtest` installed by default. If you’re getting errors from installing yarn, you may want to run `sudo apt remove cmdtest` first. Refer to https://github.com/yarnpkg/yarn/issues/2821 for more information.
-1. `curl -fsSL https://code-server.dev/install.sh | sh`
+1. Download and install code-server: `curl -fsSL https://code-server.dev/install.sh | sh`
 1. Add the output to your path --> `/home/pi/.yarn/bin`
 1. Start code-server: `code-server`
 1. Modify the generated yaml config file: `/home/pi/.local/share/code-server` --> `/home/pi/.config/code-server/config.yaml`
