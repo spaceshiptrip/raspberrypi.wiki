@@ -13,3 +13,7 @@ A764-6923                            ├─mmcblk0p1
 2f4adfbf-32e5-44ec-9323-1d08cbe8c29e └─mmcblk0p2
                                           ext4    29.5G /          rootfs
 ```
+
+The Raspberry Pi uses mount points / and /boot. Your storage device will show up in this list, along with any other connected storage.
+
+1. Use the SIZE, LABEL, and MODEL columns to identify the name of the disk partition that points to your storage device. For example, `sda1`
