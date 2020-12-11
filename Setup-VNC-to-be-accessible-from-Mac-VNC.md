@@ -2,22 +2,22 @@ I wanted to keep things simple and not install a new VNC Client on the Mac but u
 
 ### Headless VncServer Configuration
 1. If you need to configure accessing the pi with osx's Screen, but only have headless access to the pi, you can use a vnc config file.
-```
-sudo raspi-config > Interface Options > VNC > Enable. Reboot.
-```
+   ```
+   sudo raspi-config > Interface Options > VNC > Enable. Reboot.
+   ```
 1. Generate the password you wish to use in screen with `vncpasswd -service`
-```
-sudo vncpasswd -service
-```
+   ```
+   sudo vncpasswd -service
+   ```
 1. Create and edit the following file here: `/etc/vnc/config.d/common.custom`
-Enter the following config:
-```
-Authentication=VncAuth
-```
+   Enter the following config:
+   ```
+   Authentication=VncAuth
+   ```
 1. Restart the vnc service:
-```
-sudo systemctl restart vncserver-x11-serviced
-```
+   ```
+   sudo systemctl restart vncserver-x11-serviced
+   ```
 1. Open Screen with the instructions above, and use the password you provided to vncpasswd.
 
 ### Monitor Logs
