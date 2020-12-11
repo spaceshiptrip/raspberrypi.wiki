@@ -1,5 +1,12 @@
 Exact copy from: https://www.raspberrypi.org/documentation/configuration/external-storage.md#:~:text=You%20can%20connect%20your%20external,%2DDRIVE%2DLABEL%3E%20location.
 
+You can connect your external hard disk, SSD, or USB stick to any of the USB ports on the Raspberry Pi, and mount the file system to access the data stored on it.
+
+By default, your Raspberry Pi automatically mounts some of the popular file systems such as FAT, NTFS, and HFS+ at the /media/pi/<HARD-DRIVE-LABEL> location.
+
+To set up your storage device so that it always mounts to a specific location of your choice, you must mount it manually.
+
+
 * Connect external hard drive to USB3 port and check what is connected:
 ```
 pi@ovation-pi:~ $ sudo lsblk -o UUID,NAME,FSTYPE,SIZE,MOUNTPOINT,LABEL,MODEL
