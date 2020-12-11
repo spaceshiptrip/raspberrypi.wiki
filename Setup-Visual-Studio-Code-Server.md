@@ -9,4 +9,5 @@
 1. Download and install code-server: `curl -fsSL https://code-server.dev/install.sh | sh`
 1. Add the output to your path --> `/home/pi/.yarn/bin`
 1. Start code-server: `code-server`
-1. Modify the generated yaml config file: `/home/pi/.local/share/code-server` --> `/home/pi/.config/code-server/config.yaml`
+1. Modify the generated yaml config file.  Put the static IP if you have it otherwise it will go to localhost.  You may need to change the port since the default of 8080 is the development HTTP port.  You can also configure the password.  Up to you.
+`/home/pi/.local/share/code-server` --> `/home/pi/.config/code-server/config.yaml`
