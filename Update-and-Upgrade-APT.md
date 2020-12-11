@@ -1,3 +1,5 @@
+Reference: https://www.raspberrypi.org/documentation/raspbian/updating.md
+
 1. `sudo apt update`
 1. `sudo apt full-upgrade`
 Note that `full-upgrade` is used in preference to a simple `upgrade`, as it also picks up any dependency changes that may have been made.
