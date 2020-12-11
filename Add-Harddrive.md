@@ -1,3 +1,5 @@
+Exact copy from: https://www.raspberrypi.org/documentation/configuration/external-storage.md#:~:text=You%20can%20connect%20your%20external,%2DDRIVE%2DLABEL%3E%20location.
+
 * Connect external hard drive to USB3 port and check what is connected:
 ```
 pi@ovation-pi:~ $ sudo lsblk -o UUID,NAME,FSTYPE,SIZE,MOUNTPOINT,LABEL,MODEL
