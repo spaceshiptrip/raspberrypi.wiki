@@ -8,6 +8,7 @@
 
 ## iOS client
 1. If you're gonna use one, get an XMBC type player. For video can't beat VLC for iPhone.  It is bad if you want to view images.
-1. PlayerXtreme for video and pictures is a good one, but $9 where VLC is free
+1. PlayerXtreme for video and pictures is a good one, but $9 where VLC is free.
 1. PlayerXtreme and VLC are are able to scan your network to find the dlna server with the friendly_name
+1. They both play audio as well if you have mp3 or ogg files
 1. If you want to view back up images, use `File Explorer` for iOS --> able to back up images/video as well as view them.  Haven't watched a feature length film on it yet.
