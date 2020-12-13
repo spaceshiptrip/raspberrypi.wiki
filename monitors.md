@@ -1,3 +1,9 @@
+### List out the displays that are available
+```
+xrandr -q
+```
+
+
 ### config.txt for 2K display
 ```
 hdmi_group=2
