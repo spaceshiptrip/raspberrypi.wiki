@@ -27,5 +27,7 @@ Things ya gotta do:
     sudo apt install nmap
     nmap -sP 192.168.1.0/24
     ```
-
+1. Things you should think of installing:
+   * `sudo apt install screen`
+      * this should be installed when running headless
         
