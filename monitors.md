@@ -7,3 +7,5 @@ max_framebuffer_width=2560
 max_framebuffer_height=1440
 hdmi_pixel_freq_limit=400000000
 ```
+
+https://gist.github.com/snobu/daf54b415e986baf8b0935d6e0caf4b1
