@@ -8,6 +8,10 @@
    ```
    sudo apt-get install -y nodejs
    ```
+1. Clean up - Recommended:
+   ```
+   sudo apt autoremove
+   ```
 1. From their installation instructions:
    ```
    ## Run `sudo apt-get install -y nodejs` to install Node.js 15.x and npm
