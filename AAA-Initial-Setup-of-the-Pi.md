@@ -13,9 +13,8 @@ Things ya gotta do:
     1. `sudo vim /etc/dhcpcd.conf`
     1. Add the static information:
        ```
-       # static IP for ovation-pi on rennaissance
        interface eth0
-       static ip_address=192.168.1.48
+       static ip_address=192.168.1.4
        static routers=192.168.1.1
        static domain_name_servers=8.8.8.8
        ```
