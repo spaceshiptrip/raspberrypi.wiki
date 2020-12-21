@@ -13,6 +13,7 @@ Things ya gotta do:
     1. `sudo vim /etc/dhcpcd.conf`
     1. Add the static information:
        ```
+       # This is an example replace with your specific information
        interface eth0
        static ip_address=192.168.1.4
        static routers=192.168.1.1
