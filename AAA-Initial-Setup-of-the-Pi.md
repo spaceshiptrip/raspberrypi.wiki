@@ -1,6 +1,7 @@
 # Things ya gotta do:
 
-1. For Labist Pi boards, follow the instructions to put the Pi together.
+1. For Labist Pi boards, follow the instructions to put the Pi together.  
+1. It should have come with a memory card with `Raspberry Pi OS` installed by default.  You can skip instructions online for `NOOBS` setup.
 1. After building the computer, the OS card slot is on the bottom top side, PUT THE PROVIDED MEMORY CARD THERE.
 1. The next steps will require interacting with the Raspian Operating System through the terminal and issuing command line commands, to get familiar with it, check out the [Beginners Guide 4th edition v2](http://jaytorres.com/rpi/BeginnersGuide-4thEd-Eng_v2.pdf)
 
