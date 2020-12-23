@@ -9,3 +9,6 @@ sudo apt update
 sudo apt install python3 idle3
 ```
 This will install Python 3 (and IDLE), and you should then be able to find it in your Application menu.
+
+### Setting up the Development Environment
+To start coding, follow the steps to set up your python virtual environment: https://github.com/spaceshiptrip/raspberrypi/wiki/Setup-Python-Development-Environment
