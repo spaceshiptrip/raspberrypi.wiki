@@ -1,10 +1,10 @@
-Things ya gotta do:
+h1. Things ya gotta do:
 
 1. For Labist Pi boards, follow the instructions to put the Pi together.
 1. After building the computer, the OS card slot is on the bottom top side, PUT THE PROVIDED MEMORY CARD THERE.
 1. The next steps will require interacting with the Raspian Operating System through the terminal and issuing command line commands, to get familiar with it, check out the [Beginners Guide 4th edition v2](http://jaytorres.com/rpi/BeginnersGuide-4thEd-Eng_v2.pdf)
 
-Network and connection setup:
+h3. Network and connection setup:
 1. When you set it up, even if you're using hardwire, enable and connect to wireless.  It'll save grief later.
 1. The following procedure requires opening a terminal shell and customizing your network information.
 1. Setting up static ip - this will allow you to connect to the computer from other computers in your network.  By having a static IP, the RPI address will always be the same.
@@ -30,7 +30,7 @@ Network and connection setup:
     1. Enable VNC
     1. Change the name of the computer 
 
-Status and computer information:
+h3. Status and computer information:
 1. Check how much space is left: `df -H`
 1. see what hardware is on the network:
     ```
