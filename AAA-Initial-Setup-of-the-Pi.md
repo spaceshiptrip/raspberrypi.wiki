@@ -39,6 +39,14 @@
     nmap -sP 192.168.1.0/24
     ```
 ### Updates and Upgrades
+1. Run `lsb_release -a` to find out what version of the operating system you have.  As of this writing, my output is:
+```
+No LSB modules are available.
+Distributor ID:	Raspbian
+Description:	Raspbian GNU/Linux 10 (buster)
+Release:	10
+Codename:	buster
+```
 1. On a fresh install, the system should have automatically updated and fully upgraded, but it is a good idea to continue doing it periodically.  Follow these steps: https://github.com/spaceshiptrip/raspberrypi/wiki/Update-and-Upgrade-APT
 
 ### Other Installs
