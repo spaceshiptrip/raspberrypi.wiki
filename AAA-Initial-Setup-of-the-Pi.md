@@ -20,7 +20,7 @@
        static routers=192.168.1.1
        static domain_name_servers=8.8.8.8
        ```
-    1. reboot
+    1. reboot with the command `sudo shutdown -r now`
     1. DONE
 1. Enable ssh - this allows you to log into this computer from another computer through a secure shell:
     1. `sudo raspi-config`
