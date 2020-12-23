@@ -41,4 +41,5 @@
 1. Things you should think of installing:
    * `sudo apt install screen`
       * this should be installed when running headless (without a monitor connected to it)
+   * Upgrading to Python 3, instructions here: https://github.com/spaceshiptrip/raspberrypi/wiki/Install-Python-3
         
