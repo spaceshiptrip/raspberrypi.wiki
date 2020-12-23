@@ -38,6 +38,10 @@
     sudo apt install nmap
     nmap -sP 192.168.1.0/24
     ```
+### Updates and Upgrades
+1. On a fresh install, the system should have automatically updated and fully upgraded, but it is a good idea to continue doing it periodically.  Follow these steps: https://github.com/spaceshiptrip/raspberrypi/wiki/Update-and-Upgrade-APT
+
+### Other Installs
 1. Things you should think of installing:
    * `sudo apt install screen`
       * this should be installed when running headless (without a monitor connected to it)
