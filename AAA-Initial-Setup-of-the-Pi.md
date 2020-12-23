@@ -1,13 +1,13 @@
 Things ya gotta do:
 
-1. For Labist Pi boards, the OS card slot is on the bottom top side, PUT CARD THERE
+1. For Labist Pi boards, follow the instructions to put the Pi together.
+1. After building the computer, the OS card slot is on the bottom top side, PUT THE PROVIDED MEMORY CARD THERE.
+1. The next steps will require interacting with the Raspian Operating System through the terminal and issuing command line commands, to get familiar with it, check out the [Beginners Guide 4th edition v2](http://jaytorres.com/rpi/BeginnersGuide-4thEd-Eng_v2.pdf)
+
+Network and connection setup:
 1. When you set it up, even if you're using hardwire, enable and connect to wireless.  It'll save grief later.
-1. Enable ssh:
-    1. `sudo raspi-config`
-    1. Many settings there, one of them is the `Interfacing Options` Choose that
-    1. Enable ssh
-    1. DONE
-1. Setting up static ip:
+1. The following procedure requires opening a terminal shell and customizing your network information.
+1. Setting up static ip - this will allow you to connect to the computer from other computers in your network.  By having a static IP, the RPI address will always be the same.
     1. `ifconfig | grep inet` --> Grab the `eth0` since `wlan0` is the wireless\
     1. `route -n` --> get the router IP
     1. `sudo vim /etc/dhcpcd.conf`
@@ -21,6 +21,16 @@ Things ya gotta do:
        ```
     1. reboot
     1. DONE
+1. Enable ssh - this allows you to log into this computer from another computer through a secure shell:
+    1. `sudo raspi-config`
+    1. Many settings there, one of them is the `Interfacing Options` Choose that
+    1. Enable ssh
+    1. DONE
+1. Since you're in `raspi-config`, enable other items:
+    1. Enable VNC
+    1. Change the name of the computer 
+
+Status and computer information:
 1. Check how much space is left: `df -H`
 1. see what hardware is on the network:
     ```
@@ -29,5 +39,5 @@ Things ya gotta do:
     ```
 1. Things you should think of installing:
    * `sudo apt install screen`
-      * this should be installed when running headless
+      * this should be installed when running headless (without a monitor connected to it)
         
