@@ -3,6 +3,8 @@
 xrandr -q
 ```
 
+## Config.txt file:
+While booting up, the Raspberry Pi reads some configuration parameters from the SD card. These parameters are stored in a file named config. txt and located in the /boot partition at /boot/config. txt.
 
 ### config.txt for 2K display
 ```
