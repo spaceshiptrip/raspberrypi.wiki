@@ -9,3 +9,13 @@
     1. If you are getting permissions issues, look at: https://www.digitalocean.com/community/questions/how-to-fix-docker-got-permission-denied-while-trying-to-connect-to-the-docker-daemon-socket
     1. You probably screwed up setting the group and user
 1. `docker run hello-world`
+
+h3. Errors
+
+If you get the following or anything like it:
+```
+failed to create endpoint zealous_mcclintock on network bridge: failed to add the host (vethe655fd5) <=> sandbox (vethdd11eed) pair interfaces: operation not supported
+```
+1. Reboot your system.  There was probably a kernel update of some sort and your system just needs to be bounced.
+1. If that doesn't fix it, here's more information on the issue:
+https://serverfault.com/questions/738773/docker-failed-to-add-the-pair-interfaces-operation-not-supported
