@@ -10,7 +10,7 @@
     1. You probably screwed up setting the group and user
 1. `docker run hello-world`
 
-h3. Errors
+### Errors
 
 If you get the following or anything like it:
 ```
