@@ -19,3 +19,14 @@ failed to create endpoint zealous_mcclintock on network bridge: failed to add th
 1. Reboot your system.  There was probably a kernel update of some sort and your system just needs to be bounced.
 1. If that doesn't fix it, here's more information on the issue:
 https://serverfault.com/questions/738773/docker-failed-to-add-the-pair-interfaces-operation-not-supported
+
+
+---
+
+If your Docker container does not start, go into the docker shell and start debugging:
+
+```
+pi@takamine-pi:~/Workspaces/lovenancytorres.com/website/lovenancytorres $ docker run -it website /bin/sh
+```
+
+Where website = the container
