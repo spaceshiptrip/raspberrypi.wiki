@@ -32,4 +32,21 @@ Then add it into your .zshrc file
 vim ~/.zshrc
 plugins=(git zsh-autosuggestions autojump zsh-syntax-highlighting)
 Now restart the terminal and enjoy coding with shell!
+``` 
+
+Plugins for zsh
+
+1. https://medium.com/@caulfieldOwen/youre-missing-out-on-a-better-mac-terminal-experience-d73647abf6d7
+
 ```
+git clone https://github.com/denysdovhan/spaceship-prompt.git "$ZSH_CUSTOM/themes/spaceship-prompt"
+```
+
+Symlink spaceship.zsh-theme to your oh-my-zsh custom themes directory:
+```
+ln -s "$ZSH_CUSTOM/themes/spaceship-prompt/spaceship.zsh-theme" "$ZSH_CUSTOM/themes/spaceship.zsh-theme"
+```
+
+
+Set `ZSH_THEME="spaceship"` in your .zshrc ‘s “theme” section.
+
