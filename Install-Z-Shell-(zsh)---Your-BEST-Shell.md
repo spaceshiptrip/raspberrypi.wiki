@@ -50,3 +50,9 @@ ln -s "$ZSH_CUSTOM/themes/spaceship-prompt/spaceship.zsh-theme" "$ZSH_CUSTOM/the
 
 Set `ZSH_THEME="spaceship"` in your .zshrc ‘s “theme” section.
 
+### Install the themes: 
+
+ read the above website and follow the here link listen in thenactual website
+
+use Powerline:
+https://github.com/spaceshiptrip/powerline
