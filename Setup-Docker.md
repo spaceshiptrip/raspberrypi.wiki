@@ -30,3 +30,33 @@ pi@takamine-pi:~/Workspaces/lovenancytorres.com/website/lovenancytorres $ docker
 ```
 
 Where website = the container
+
+
+----
+
+If you need to debug by going into the Docker container shell, run the following:
+
+``` 
+docker run -t -i -p 4000:80 <container-name> /bin/sh
+```
+
+Where <container-name> is the name of the container you built.
+
+This will get you into the shell and you can do your shell commands including starting the app inside the container to debug.
+
+----
+
+
+When doing a `docker build` and seeing this error with an Ubuntu:latest image: 
+```
+Err:1 http://ports.ubuntu.com/ubuntu-ports focal InRelease At least one invalid signature was encountered.
+```
+
+How I fixed it --> change to `ubuntu:16.04`
+
+I also cleaned up my old DOCKER builds:
+```
+    docker image prune -f
+    docker system prune --force
+    docker container prune
+```
