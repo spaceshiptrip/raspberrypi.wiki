@@ -5,6 +5,36 @@
 1. After building the computer, the OS card slot is on the bottom top side, PUT THE PROVIDED MEMORY CARD THERE.
 1. The next steps will require interacting with the Raspian Operating System through the terminal and issuing command line commands, to get familiar with it, check out the [Beginners Guide 4th edition v2](http://jaytorres.com/rpi/BeginnersGuide-4thEd-Eng_v2.pdf)
 
+### Important Selection
+Most modern OSs utilize a 64 bit architecture, think of it as a wider highway and information are in cars.  You _want_ 64 bit architecture.  To enable it in Raspberry pi, edit the `config.txt` file:
+
+```
+sudo vim /boot/config.txt
+```
+
+Add the following line anywhere near the bottom:
+
+```
+arm_64=1
+```
+
+Then reboot:   `sudo shutdown -r now`
+
+Verify that you're running 64 bit:
+```
+uname -a
+```
+
+You should see something similar to:
+```
+pi@raspberrypi-4:~ $ uname -a
+Linux raspberrypi-4 4.19.75-v8+ #1270 SMP PREEMPT Tue Sep 24 18:59:17 BST 2019 aarch64 GNU/Linux
+pi@raspberrypi-4:~ $
+```
+
+Enjoy the faster highway!
+
+
 ### Network and connection setup:
 1. When you set it up, even if you're using hardwire, enable and connect to wireless.  It'll save grief later.
 1. The following procedure requires opening a terminal shell and customizing your network information.
