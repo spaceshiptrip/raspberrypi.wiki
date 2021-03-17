@@ -26,9 +26,38 @@ Before installing all of ZSH make sure you download a couple things:
      ```
      ZSH_THEME="spaceship"
      ```
+1. Set up the ~/.zshrc **THIS IS ONLY COMPATIBLE WITH NERD FONTS INSTALLED**<br>
+   The docker font below that is commented out shows up weird, but you can uncomment and try it out yourself.
+   ```
+   # Prompt
+ZSH_THEME="spaceship"
+SPACESHIP_PROMPT_ADD_NEWLINE="true"
+SPACESHIP_CHAR_PREFIX='\ufbdf '
+SPACESHIP_CHAR_PREFIX_COLOR='yellow'
+SPACESHIP_CHAR_SUFFIX=(" ")
+SPACESHIP_CHAR_COLOR_SUCCESS="yellow"
+SPACESHIP_CHAR_SYMBOL='~'
+SPACESHIP_PROMPT_DEFAULT_PREFIX="$USER"
+SPACESHIP_PROMPT_FIRST_PREFIX_SHOW="true"
+SPACESHIP_VENV_COLOR="magenta"
+SPACESHIP_VENV_PREFIX="("
+SPACESHIP_VENV_SUFFIX=")"
+SPACESHIP_VENV_SYMBOL='\uf985'
+SPACESHIP_USER_SHOW="true"
+# SPACESHIP_DOCKER_SYMBOL='\ue7b0'
+SPACESHIP_DOCKER_VERBOSE='false'
+SPACESHIP_BATTERY_SHOW='always'
+SPACESHIP_BATTERY_SYMBOL_DISCHARGING='\uf57d'
+SPACESHIP_BATTERY_SYMBOL_FULL='\uf583'
+SPACESHIP_BATTERY_SYMBOL_CHARGING='\uf588'
+   ```
 
 Oh-My-ZSH: https://www.seeedstudio.com/blog/2020/03/06/prettify-raspberry-pi-shell-with-oh-my-zsh/
 
+
+
+---
+### Directions from website above:
  
 ```
 Firstly, you have to install zsh to replace bash.
