@@ -6,9 +6,30 @@ https://blog.confirm.ch/zsh-tips-changing-directories/
 setopt auto_cd
 ```
 
+---
 
 ### Installing the best ZSH command tools:
+
+Before installing all of ZSH make sure you download a couple things:
+1. autojump
+   * Mac using **homebrew**: `brew install autojump`
+   * Debian: `sudo apt install autojump`
+1. Nerd Fonts
+
+1. Oh My ZSH:
+   * cURL: `sh -c "$(curl -fsSL https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"`
+   * wget: ` sh -c "$(wget https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.sh -O -)"`
+1. Spaceship prompt
+   * `git clone https://github.com/denysdovhan/spaceship-prompt.git "$ZSH_CUSTOM/themes/spaceship-prompt" --depth=1`
+   * `ln -s "$ZSH_CUSTOM/themes/spaceship-prompt/spaceship.zsh-theme" "$ZSH_CUSTOM/themes/spaceship.zsh-theme"`
+   * Add the following to `.zshrc`:
+     ```
+     ZSH_THEME="spaceship"
+     ```
+
 Oh-My-ZSH: https://www.seeedstudio.com/blog/2020/03/06/prettify-raspberry-pi-shell-with-oh-my-zsh/
+
+ 
 ```
 Firstly, you have to install zsh to replace bash.
 
