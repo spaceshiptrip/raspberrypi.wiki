@@ -51,6 +51,21 @@ Before installing all of ZSH make sure you download a couple things:
    SPACESHIP_BATTERY_SYMBOL_FULL='\uf583'
    SPACESHIP_BATTERY_SYMBOL_CHARGING='\uf588'
    ```
+1. Install dircolors solarized so you can use the dark theme and still see the files
+   * Oh-My-ZSH:
+      ```
+      git clone --recursive git://github.com/joel-porquet/zsh-dircolors-solarized $ZSH_CUSTOM/plugins/zsh-dircolors-solarized
+      ```
+
+      Enable plugin in `~/.zshrc`:
+      ```
+      plugins=(zsh-dircolors-solarized)
+      ```
+      
+
+
+
+
 
 Oh-My-ZSH: https://www.seeedstudio.com/blog/2020/03/06/prettify-raspberry-pi-shell-with-oh-my-zsh/
 
