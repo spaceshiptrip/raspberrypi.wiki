@@ -59,6 +59,19 @@ Before installing all of ZSH make sure you download a couple things:
    SPACESHIP_BATTERY_SYMBOL_FULL='\uf583'
    SPACESHIP_BATTERY_SYMBOL_CHARGING='\uf588'
    ```
+1. Set up the plugins environment:
+   ```
+   plugins=(git zsh-autosuggestions autojump zsh-syntax-highlighting docker npm docker-compose)
+   ```
+   * Make sure to install the plugins autoguggestions and sytax highlighting:
+   * Autosuggestions:
+     ```
+     git clone https://github.com/zsh-users/zsh-autosuggestions ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-autosuggestions
+     ```
+   * Syntax Highlighting:
+     ```
+     git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-syntax-highlighting
+     ```
 1. Install dircolors solarized so you can use the dark theme and still see the files
    * Oh-My-ZSH:
       ```
