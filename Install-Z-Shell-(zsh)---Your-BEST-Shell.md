@@ -21,6 +21,9 @@ Before installing all of ZSH make sure you download a couple things:
      brew tap homebrew/cask-fonts
      brew install --cask font-hack-nerd-font
      ```
+   * Windows
+     * Install each font manually from https://www.nerdfonts.com/font-downloads
+     * `OTF` fonts preferred but `TTF` fonts OK
 1. Oh My ZSH:
    * cURL: `sh -c "$(curl -fsSL https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"`
    * wget: ` sh -c "$(wget https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.sh -O -)"`
