@@ -16,6 +16,11 @@ Before installing all of ZSH make sure you download a couple things:
    * Debian: `sudo apt install autojump`
 1. Nerd Fonts
    * https://github.com/ryanoasis/nerd-fonts
+   * Mac:
+     ```
+     brew tap homebrew/cask-fonts
+     brew install --cask font-hack-nerd-font
+     ```
 1. Oh My ZSH:
    * cURL: `sh -c "$(curl -fsSL https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"`
    * wget: ` sh -c "$(wget https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.sh -O -)"`
