@@ -82,8 +82,23 @@ Before installing all of ZSH make sure you download a couple things:
       ```
       plugins=(zsh-dircolors-solarized)
       ```
-      
 
+---
+
+## Integrating Visual Studio Code
+1. Set up the `settings.json` file: <cmd><shift>p
+1. Search for the app's `settings.json`
+1. Add the following:
+   * Mac:
+     ```
+     {
+        "window.zoomLevel": 1,
+        "terminal.external.osxExec": "iTerm.app",
+        "terminal.integrated.shell.osx": "/bin/zsh",
+        "terminal.integrated.fontFamily": "Hack Nerd Font",
+        "terminal.integrated.fontSize": 14
+     }
+     ```
 
 
 
