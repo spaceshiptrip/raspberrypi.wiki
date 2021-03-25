@@ -1,4 +1,4 @@
-1. Find the current version of nodejs LTS
+1. Find the current version of nodejs LTS --> https://nodejs.org/en/about/releases/
 1. At the time of writing, current LTS version was 15.  Your mileage may vary.
 1. curl it down:
    ```
