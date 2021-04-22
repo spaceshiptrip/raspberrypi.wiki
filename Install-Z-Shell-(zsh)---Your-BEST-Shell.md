@@ -157,3 +157,13 @@ Set `ZSH_THEME="spaceship"` in your .zshrc ‘s “theme” section.
 
 use Powerline:
 https://github.com/spaceshiptrip/powerline
+
+---
+
+## LSD for terminals
+works only with nerdfonts
+https://github.com/Peltoche/lsd/releases
+
+### termux setup
+https://github.com/Peltoche/lsd/issues/423
+
