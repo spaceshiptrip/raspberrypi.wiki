@@ -73,6 +73,7 @@ Before installing all of ZSH make sure you download a couple things:
      git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-syntax-highlighting
      ```
 1. Install dircolors solarized so you can use the dark theme and still see the files
+   * **Sources: https://github.com/seebi/dircolors-solarized**
    * Oh-My-ZSH:
       ```
       git clone --recursive git://github.com/joel-porquet/zsh-dircolors-solarized $ZSH_CUSTOM/plugins/zsh-dircolors-solarized
@@ -82,6 +83,11 @@ Before installing all of ZSH make sure you download a couple things:
       ```
       plugins=(zsh-dircolors-solarized)
       ```
+
+1. Install lsd
+   * May not work for some systems because ruby setup is not compatible. _Maybe the RPi systems?_
+   * https://github.com/Peltoche/lsd
+   * Mac install through **brew**: `brew install lsd`
 
 ---
 
@@ -99,6 +105,7 @@ Before installing all of ZSH make sure you download a couple things:
         "terminal.integrated.fontSize": 14
      }
      ```
+
 
 
 
