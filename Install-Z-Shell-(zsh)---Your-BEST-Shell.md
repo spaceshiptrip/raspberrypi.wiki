@@ -1,6 +1,7 @@
 ## Install ZSH
 
 ### Change default shell in ubuntu
+**NOTE: without sudo should work. If you use sudo it will change the shell not for your working user but for root**
 ```
 chsh -s $(which zsh)
 ```
