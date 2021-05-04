@@ -5,6 +5,21 @@
 chsh -s $(which zsh)
 ```
 
+If that doesn't work:
+
+1. Open /etc/passwd:
+```
+sudo vi /etc/passwd
+```
+1. Find the line with your username:
+```
+username:x:1634231:100:Your Name:/home/username:/bin/bash
+```
+1. and replace bash with zsh:
+```
+username:x:1634231:100:Your Name:/home/username:/bin/zsh
+```
+
 ### Using it with auto cd:
 
 https://blog.confirm.ch/zsh-tips-changing-directories/
