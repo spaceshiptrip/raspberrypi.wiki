@@ -1,3 +1,10 @@
+## Install ZSH
+
+### Change default shell in ubuntu
+```
+chsh -s $(which zsh)
+```
+
 ### Using it with auto cd:
 
 https://blog.confirm.ch/zsh-tips-changing-directories/
