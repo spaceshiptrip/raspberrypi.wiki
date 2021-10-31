@@ -47,6 +47,12 @@ Before installing all of ZSH make sure you download a couple things:
    * Windows
      * Install each font manually from https://www.nerdfonts.com/font-downloads
      * `OTF` fonts preferred but `TTF` fonts OK
+        * For Windows download zip file and expand
+        * Current setup is with: Meslo LG S Regular Nerd Font Complete Mono Windows Compatible
+        * To update the Windows Terminal, go to Settings --> Appearance --> Font Face
+   * Typical Fonts:
+     * [Meslo Font](https://github.com/ryanoasis/nerd-fonts/releases/download/v2.1.0/Meslo.zip)
+     
 1. Oh My ZSH:
    * cURL: `sh -c "$(curl -fsSL https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"`
    * wget: ` sh -c "$(wget https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.sh -O -)"`
