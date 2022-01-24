@@ -16,6 +16,8 @@ sudo apt install libraspberrypi-bin
 ```
 
 Dashboards:
+* Overall Dashboard should be with Homer:
+   * https://github.com/bastienwirtz/homer#getting-started
 * Simple Raspberry Pi Dashboard:
    * https://github.com/femto-code/Raspberry-Pi-Dashboard
    * It uses HTTPD with PHP, so I won't consider it "modern" but it's got a ton of information if you set up the permissions properly
