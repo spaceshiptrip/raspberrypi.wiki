@@ -113,6 +113,10 @@ Before installing all of ZSH make sure you download a couple things:
      ```
      git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-syntax-highlighting
      ```
+1. Enable VI mode for SPACESHIP Prompt at the end of the .zshrc file
+   ```
+   spaceship_vi_mode_enable
+   ```
 1. Install dircolors solarized so you can use the dark theme and still see the files
    * **Sources: https://github.com/seebi/dircolors-solarized**
    * Oh-My-ZSH:
