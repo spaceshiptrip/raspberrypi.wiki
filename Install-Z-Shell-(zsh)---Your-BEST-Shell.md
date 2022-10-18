@@ -126,7 +126,7 @@ Before installing all of ZSH make sure you download a couple things:
    * **Sources: https://github.com/seebi/dircolors-solarized**
    * Oh-My-ZSH:
       ```
-      git clone --recursive git://github.com/joel-porquet/zsh-dircolors-solarized $ZSH_CUSTOM/plugins/zsh-dircolors-solarized
+      git clone --recursive https://github.com/joel-porquet/zsh-dircolors-solarized.git $ZSH_CUSTOM/plugins/zsh-dircolors-solarized
       ```
 
       Enable plugin in `~/.zshrc`:
