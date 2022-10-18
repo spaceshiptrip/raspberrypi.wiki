@@ -40,9 +40,9 @@ Before installing all of ZSH make sure you download a couple things:
 1. Nerd Fonts
    * https://github.com/ryanoasis/nerd-fonts
    * Linux (ubuntu based):
-     1.) Download a [Nerd Font](http://nerdfonts.com/)
-     2.) Unzip and copy to `~/.fonts`
-     3.) Run the command `fc-cache -fv` to manually rebuild the font cache
+     * Download a [Nerd Font](http://nerdfonts.com/)
+     * Unzip and copy to `~/.fonts`
+     * Run the command `fc-cache -fv` to manually rebuild the font cache
 
    * Mac:
      ```
