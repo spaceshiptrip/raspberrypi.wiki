@@ -76,6 +76,12 @@ Before installing all of ZSH make sure you download a couple things:
      ```
      ln -s "$ZSH_CUSTOM/themes/spaceship-prompt/spaceship.zsh-theme" "$ZSH_CUSTOM/themes/spaceship.zsh-theme"
      ```
+   * Install VI Mode:
+     ```
+     git clone https://github.com/spaceship-prompt/spaceship-vi-mode.git $ZSH_CUSTOM/plugins/spaceship-vi-mode
+     ```
+     Note: For oh-my-zsh users with vi-mode plugin enabled: Add export RPS1="%{$reset_color%}" before source $ZSH/oh-my-zsh.sh in .zshrc to disable default <<< NORMAL mode indicator in right prompt.
+
    * Add the following to `.zshrc`:
      ```
      ZSH_THEME="spaceship"
@@ -107,7 +113,7 @@ Before installing all of ZSH make sure you download a couple things:
    ```
 1. Set up the plugins environment:
    ```
-   plugins=(git zsh-autosuggestions autojump zsh-syntax-highlighting docker npm docker-compose)
+   plugins=(git zsh-autosuggestions autojump zsh-syntax-highlighting docker npm docker-compose spaceship-vi-mode)
    ```
    * Make sure to install the plugins autoguggestions and sytax highlighting:
    * Autosuggestions:
