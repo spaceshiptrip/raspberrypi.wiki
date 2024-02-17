@@ -49,6 +49,7 @@ Before installing all of ZSH make sure you download a couple things:
      brew tap homebrew/cask-fonts
      brew install --cask font-hack-nerd-font
      ```
+     [More info about different NERD fonts and brew](https://github.com/Homebrew/homebrew-cask-fonts/blob/master/Casks/font-ibm-plex-mono.rb)
    * Windows
      * Install each font manually from https://www.nerdfonts.com/font-downloads
      * `OTF` fonts preferred but `TTF` fonts OK
