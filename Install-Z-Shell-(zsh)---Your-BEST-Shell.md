@@ -87,6 +87,11 @@ Before installing all of ZSH make sure you download a couple things:
      ```
      ZSH_THEME="spaceship"
      ```
+1. Set this in the first part of your `.zshrc` file:
+   ```
+   export LANG=en_US.UTF-8
+   export LC_ALL=en_US.UTF-8
+   ```
 1. Set up the ~/.zshrc **THIS IS ONLY COMPATIBLE WITH NERD FONTS INSTALLED**<br>
    The docker font below that is commented out shows up weird, but you can uncomment and try it out yourself.
    ```
